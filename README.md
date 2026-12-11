@@ -51,8 +51,8 @@
 
 #### ⭐ Recent Stars
 
-- [jkcoxson/jas](https://github.com/jkcoxson/jas) - Jackson&#39;s App Sensei - a server software alternative to store apps (1 day ago)
-- [FifiTheBulldog/ios-settings-urls](https://github.com/FifiTheBulldog/ios-settings-urls) - A collection of iOS Settings URLs (1 day ago)
+- [jkcoxson/jas](https://github.com/jkcoxson/jas) - Jackson&#39;s App Sensei - a server software alternative to store apps (2 days ago)
+- [FifiTheBulldog/ios-settings-urls](https://github.com/FifiTheBulldog/ios-settings-urls) - A collection of iOS Settings URLs (2 days ago)
 - [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) -  (1 week ago)
 - [GaryOderNichts/evwii](https://github.com/GaryOderNichts/evwii) - Wii U plugin to enhance the vWii mode (3 weeks ago)
 - [drakmor/nanoDNS](https://github.com/drakmor/nanoDNS) - Playstation 4/5 DNS proxy server (3 weeks ago)
