@@ -51,11 +51,11 @@
 
 #### ⭐ Recent Stars
 
-- [jkcoxson/jas](https://github.com/jkcoxson/jas) - Jackson&#39;s App Sensei - a server software alternative to store apps (5 days ago)
-- [FifiTheBulldog/ios-settings-urls](https://github.com/FifiTheBulldog/ios-settings-urls) - A collection of iOS Settings URLs (5 days ago)
-- [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) -  (1 week ago)
-- [GaryOderNichts/evwii](https://github.com/GaryOderNichts/evwii) - Wii U plugin to enhance the vWii mode (3 weeks ago)
-- [drakmor/nanoDNS](https://github.com/drakmor/nanoDNS) - Playstation 4/5 DNS proxy server (4 weeks ago)
+- [jkcoxson/jas](https://github.com/jkcoxson/jas) - Jackson&#39;s App Sensei - a server software alternative to store apps (6 days ago)
+- [FifiTheBulldog/ios-settings-urls](https://github.com/FifiTheBulldog/ios-settings-urls) - A collection of iOS Settings URLs (6 days ago)
+- [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) -  (2 weeks ago)
+- [GaryOderNichts/evwii](https://github.com/GaryOderNichts/evwii) - Wii U plugin to enhance the vWii mode (4 weeks ago)
+- [drakmor/nanoDNS](https://github.com/drakmor/nanoDNS) - Playstation 4/5 DNS proxy server (1 month ago)
 - [0xdeadf1sh/AssemblyForNeovim](https://github.com/0xdeadf1sh/AssemblyForNeovim) - Small lua script that shows inline assembly in neovim (x64, aarch64) for C, C&#43;&#43;, and Rust. (1 month ago)
 - [ravenscroftj/freshrss-flaresolverr-extension](https://github.com/ravenscroftj/freshrss-flaresolverr-extension) - FreshRSS plugin that provides cloudflare puzzle solving via flaresolverr (1 month ago)
 - [notken12/licensesnip](https://github.com/notken12/licensesnip) - Automatically add license headers to your source code, customizable for any language using a config file. (1 month ago)
