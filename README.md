@@ -6,7 +6,7 @@
 
 #### 👩‍💻 Check out what I'm currently working on
 
-- [elanora96/nixos-configuration](https://github.com/elanora96/nixos-configuration) - Flake based nixos config(s) (2 weeks ago)
+- [elanora96/nixos-configuration](https://github.com/elanora96/nixos-configuration) - Flake based nixos config(s) (3 weeks ago)
 - [elanora96/elanora96.github.io](https://github.com/elanora96/elanora96.github.io) - My personal site. Uses React with Typescript, Vite, MDX, and many other technologies for a great balance of UX and DX (5 months ago)
 - [elanora96/pdf_flatedecode](https://github.com/elanora96/pdf_flatedecode) - Search for flatedecode objects in a pdf, and decode them? (8 months ago)
 - [elanora96/dotfiles](https://github.com/elanora96/dotfiles) - Dotfiles managed by chezmoi (9 months ago)
@@ -51,9 +51,9 @@
 
 #### ⭐ Recent Stars
 
-- [not-jestero/SPEak-to-me](https://github.com/not-jestero/SPEak-to-me) - A side channel attack on the Cell Broadband Engine SPE rom (6 days ago)
-- [jkcoxson/jas](https://github.com/jkcoxson/jas) - Jackson&#39;s App Sensei - a server software alternative to store apps (1 week ago)
-- [FifiTheBulldog/ios-settings-urls](https://github.com/FifiTheBulldog/ios-settings-urls) - A collection of iOS Settings URLs (1 week ago)
+- [not-jestero/SPEak-to-me](https://github.com/not-jestero/SPEak-to-me) - A side channel attack on the Cell Broadband Engine SPE rom (1 week ago)
+- [jkcoxson/jas](https://github.com/jkcoxson/jas) - Jackson&#39;s App Sensei - a server software alternative to store apps (2 weeks ago)
+- [FifiTheBulldog/ios-settings-urls](https://github.com/FifiTheBulldog/ios-settings-urls) - A collection of iOS Settings URLs (2 weeks ago)
 - [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) -  (3 weeks ago)
 - [GaryOderNichts/evwii](https://github.com/GaryOderNichts/evwii) - Wii U plugin to enhance the vWii mode (1 month ago)
 - [drakmor/nanoDNS](https://github.com/drakmor/nanoDNS) - Playstation 4/5 DNS proxy server (1 month ago)
