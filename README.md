@@ -54,11 +54,11 @@
 - [not-jestero/SPEak-to-me](https://github.com/not-jestero/SPEak-to-me) - A side channel attack on the Cell Broadband Engine SPE rom (2 weeks ago)
 - [jkcoxson/jas](https://github.com/jkcoxson/jas) - Jackson&#39;s App Sensei - a server software alternative to store apps (3 weeks ago)
 - [FifiTheBulldog/ios-settings-urls](https://github.com/FifiTheBulldog/ios-settings-urls) - A collection of iOS Settings URLs (3 weeks ago)
-- [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) -  (4 weeks ago)
+- [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) -  (1 month ago)
 - [GaryOderNichts/evwii](https://github.com/GaryOderNichts/evwii) - Wii U plugin to enhance the vWii mode (1 month ago)
 - [drakmor/nanoDNS](https://github.com/drakmor/nanoDNS) - Playstation 4/5 DNS proxy server (1 month ago)
 - [0xdeadf1sh/AssemblyForNeovim](https://github.com/0xdeadf1sh/AssemblyForNeovim) - Small lua script that shows inline assembly in neovim (x64, aarch64) for C, C&#43;&#43;, and Rust. (1 month ago)
-- [ravenscroftj/freshrss-flaresolverr-extension](https://github.com/ravenscroftj/freshrss-flaresolverr-extension) - FreshRSS plugin that provides cloudflare puzzle solving via flaresolverr (1 month ago)
+- [ravenscroftj/freshrss-flaresolverr-extension](https://github.com/ravenscroftj/freshrss-flaresolverr-extension) - FreshRSS plugin that provides cloudflare puzzle solving via flaresolverr (2 months ago)
 - [notken12/licensesnip](https://github.com/notken12/licensesnip) - Automatically add license headers to your source code, customizable for any language using a config file. (2 months ago)
 - [aledeg/xExtension-LatexSupport](https://github.com/aledeg/xExtension-LatexSupport) - A FreshRSS extension which add LaTeX support (2 months ago)
 
